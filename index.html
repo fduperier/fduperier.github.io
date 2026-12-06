@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Frédéric Dupérier</title>
+<title>Frédéric Dupérier · Faire passer l'IA du prototype à la production</title>
 <meta name="description" content="Dirigeant tech et produit. Je fais passer l'IA du prototype à la production, et j'aide les organisations à s'y adapter.">
 <link rel="canonical" href="https://www.frederic-duperier.com/">
 <link rel="alternate" hreflang="fr" href="https://www.frederic-duperier.com/">
@@ -117,11 +117,14 @@
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
 a{color:var(--sky);text-underline-offset:3px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:10;background:#fff;color:#0a2540;padding:8px 14px;border-radius:4px;font-weight:600;text-decoration:none}
+.skip:focus{left:16px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1240px;margin:0 auto}
 .band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
 .deep{background:var(--deep)}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:14px max(5vw,16px)}
+body>header{position:sticky;top:0;z-index:5}
+nav{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:14px max(5vw,16px)}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px}
 nav b{font-weight:700;font-size:17px}
 nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0;font-size:15px}
@@ -139,7 +142,7 @@ p{margin:0 0 14px;max-width:66ch}
 .now strong{color:var(--ink);display:block;font-size:17px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;background:var(--pink);color:#1a0610}
-.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid #778ea1}
 .btn:hover{filter:brightness(1.08)}
 .fig{position:relative;height:clamp(230px,30vw,330px);margin-top:36px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -168,24 +171,26 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Frédéric Dupérier</b><ul><li><a href="#sujets">Sujets</a></li><li><a href="#approche">Approche</a></li><li><a href="#parcours">Parcours</a></li><li><a href="#contact">Contact</a></li><li><a href="en/" hreflang="en" lang="en">English</a></li></ul></div></nav>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header><nav><div class="wrap"><b>Frédéric Dupérier</b><ul><li><a href="#sujets">Sujets</a></li><li><a href="#approche">Approche</a></li><li><a href="#parcours">Parcours</a></li><li><a href="#contact">Contact</a></li><li><a href="en/" hreflang="en" lang="en">English</a></li></ul></div></nav></header>
+<main id="contenu">
 
-<header class="band hero"><div class="wrap">
+<section class="band hero"><div class="wrap">
   <div class="top">
     <div>
       <h1>Faire passer l'IA du prototype à la production.</h1>
       <p class="lede">Dirigeant tech et produit, j'aide les équipes à transformer leurs expérimentations IA en produits qui tiennent la route, et les organisations à s'adapter à ce que ça change.</p>
       <div class="btns"><a class="btn" href="#contact">Me contacter</a><a class="btn alt" href="https://f-d.me/linkedin">Me suivre sur LinkedIn</a></div>
     </div>
-    <div class="now"><img src="/assets/images/frederic-duperier.jpg" width="96" height="96" alt="Photo de Frédéric Dupérier"><strong>Aujourd'hui</strong>Head of Engineering, Product &amp; Design chez <a href="https://speach.me">Speach</a>, plateforme SaaS de procédures vidéo et de formation pour les environnements réglementés (GxP).</div>
+    <div class="now"><img src="/assets/images/frederic-duperier.jpg" width="96" height="96" alt="Photo de Frédéric Dupérier"><strong>Aujourd'hui</strong><span lang="en">Head of Engineering, Product &amp; Design</span> chez <a href="https://speach.me">Speach</a>, plateforme SaaS de procédures vidéo et de formation pour les environnements réglementés (GxP).</div>
   </div>
-  <div class="fig" aria-label="Route d'un projet IA : prototype, pilote, production, organisation"><svg id="route" role="img"></svg></div>
-</div></header>
+  <div class="fig"><svg id="route" role="img" aria-label="Route d'un projet IA en quatre étapes : prototype, la démo impressionne ; pilote, de vrais utilisateurs ; production, fiable, mesurée, gouvernée ; organisation, les équipes changent"></svg></div>
+</div></section>
 
 <section class="band deep" id="sujets"><div class="wrap">
   <h2>Les trois sujets sur lesquels je travaille et j'écris</h2>
   <div class="cols">
-    <article class="card"><span class="k">IA en production</span><h3>Ce qui marche vraiment, une fois la démo passée</h3><p>Choix d'architecture, coûts, qualité, gouvernance, build ou buy, petits modèles spécialisés : les décisions qui font qu'un projet IA sert enfin les utilisateurs.</p></article>
+    <article class="card"><span class="k">IA en production</span><h3>Ce qui marche vraiment, une fois la démo passée</h3><p>Choix d'architecture, coûts, qualité, gouvernance, <span lang="en">build</span> ou <span lang="en">buy</span>, petits modèles spécialisés : les décisions qui font qu'un projet IA sert enfin les utilisateurs.</p></article>
     <article class="card"><span class="k">Organisation et leadership</span><h3>Faire évoluer les équipes avec l'IA</h3><p>Nouveaux rôles, nouveaux rituels, place du CTO, du CPO et du CAIO : comment une équipe produit et tech se réorganise quand l'IA devient un outil de tous les jours.</p></article>
     <article class="card"><span class="k">Coulisses de dirigeant</span><h3>Les arbitrages qu'on ne raconte pas</h3><p>Les décisions difficiles, les erreurs et ce que j'en ai appris, après près de vingt ans à construire du logiciel puis des équipes.</p></article>
   </div>
@@ -203,7 +208,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <section class="band deep" id="parcours"><div class="wrap split">
   <div><h2>Parcours</h2><p>Le détail complet est sur LinkedIn.</p></div>
   <ol class="tl">
-    <li><span class="y">Depuis 2022</span><b>Speach, Head of Engineering, Product &amp; Design</b><span class="d">SaaS de procédures vidéo et de formation, conforme GxP.</span></li>
+    <li><span class="y">Depuis 2022</span><b>Speach, <span lang="en">Head of Engineering, Product &amp; Design</span></b><span class="d">SaaS de procédures vidéo et de formation, conforme GxP.</span></li>
     <li><span class="y">2017 à 2018</span><b>État de Genève, architecte de CHVote</b><span class="d">Système de vote électronique open source.</span></li>
     <li><span class="y">2014 à 2017</span><b>Team leader et architecte mobile</b><span class="d">Applications bancaires pour Crédit Agricole, LCL et BforBank.</span></li>
     <li><span class="y">2008 à 2014</span><b>Développeur, DevOps, puis fondateur de We Are One</b><span class="d">Conseil et développement à Genève, dont Amadeus et Crédit Agricole Titres.</span></li>
@@ -214,6 +219,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   <div><h2>Parlons de vos projets IA</h2><p class="lede">Une intervention, un échange entre dirigeants, une question sur un sujet ci-dessus : le plus simple est de m'écrire sur LinkedIn.</p></div>
   <div class="btns"><a class="btn" href="https://f-d.me/linkedin">Écrire sur LinkedIn</a><a class="btn alt" href="https://f-d.me/github">GitHub</a></div>
 </div></section>
+</main>
 
 <footer><div class="wrap"><span>© 2026 Frédéric Dupérier</span><span>France</span></div></footer>
 
@@ -239,7 +245,7 @@ const draw=()=>{
     <text x="${ax}" y="${ty+21}" text-anchor="${anc}" fill="#c9dcef" font-size="14">${steps[i][1]}</text>`}).join('');
   s.innerHTML=g+`<path id="rp" d="${d}" stroke="#8fd3ff" stroke-width="3" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
   <path d="${d}" stroke="rgba(143,211,255,.18)" stroke-width="14" fill="none" stroke-linecap="round"/>`+nodes+
-  (matchMedia('(prefers-reduced-motion: reduce)').matches?'':`<circle r="6" fill="#ff5c8a"><animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;0.67;0.67" keyTimes="0;0.7;1" calcMode="linear"><mpath href="#rp"/></animateMotion></circle>`);
+  (matchMedia('(prefers-reduced-motion: reduce)').matches?'':`<circle r="6" fill="#ff5c8a"><animateMotion dur="4.5s" repeatCount="1" fill="freeze" keyPoints="0;0.67;0.67" keyTimes="0;0.7;1" calcMode="linear"><mpath href="#rp"/></animateMotion></circle>`);
 };
 const ro=new ResizeObserver(draw);ro.observe(s);
 }
