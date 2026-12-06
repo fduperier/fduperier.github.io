@@ -2,7 +2,7 @@
 
 > Tech and product leader. Frédéric Dupérier takes AI from prototype to production and helps organizations adapt to it. He is currently Head of Engineering, Product & Design at Speach, a GxP-compliant SaaS platform for video SOPs and training in regulated manufacturing.
 
-Frédéric writes and speaks in French and English on three topics: AI in production (architecture, cost, quality, governance, build vs. buy, small specialized models), organization and leadership in the age of AI (roles of the CTO, CPO and CAIO, team evolution), and the trade-offs of tech leadership.
+Frédéric writes and speaks in French and English on three topics: AI in production (architecture, cost, quality, governance, build vs. buy, small specialized models), organization and leadership in the age of AI (roles of the CTO, CPO and CAIO, team evolution), and human skills in the age of AI (communication, judgment, curiosity, product sense, learning).
 
 Background: nearly 20 years in software, from Java developer, architect and DevOps engineer to engineering and product leader. Architect of CHVote, the open-source e-voting system of the State of Geneva (2017-2018); team leader and mobile architect for Crédit Agricole, LCL and BforBank (2014-2017); founder of We Are One, a Geneva consulting firm. Former mentor for engineering managers (Plato) and software architecture students (OpenClassrooms).
 
